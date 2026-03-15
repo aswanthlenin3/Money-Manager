@@ -1,0 +1,62 @@
+.app-container {
+  font-family: Roboto;
+  padding: 30px;
+}
+
+.top-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.top-container span {
+  color: #0b69ff;
+}
+
+.bottom-container {
+  display: flex;
+  gap: 30px;
+}
+
+.transaction-form {
+  width: 40%;
+  border: 1px solid #d7dfe9;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.transaction-form input,
+.transaction-form select {
+  margin-bottom: 15px;
+  padding: 8px;
+}
+
+.transaction-form button {
+  background-color: #0b69ff;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 80px;
+  border-radius: 6px;
+}
+
+.history-container {
+  width: 60%;
+  border: 1px solid #d7dfe9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.history-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
